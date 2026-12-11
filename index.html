@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="hi-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>#1RupayaChallenge · Supporters</title>
+  <meta name="description" content="₹1 from 1,00,000 people. Har supporter ka naam yahan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --teal:#56b3ad; --teal-ink:#123c3a; --yellow:#ffd21f; --red:#e8412b; --ink:#111; --floor:#c98a4f; --cream:#fff7d6; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Poppins",system-ui,sans-serif; color:var(--ink);
+      background:radial-gradient(circle,rgba(255,255,255,.16) 0 5px,transparent 6px) 0 0/48px 48px,var(--teal); min-height:100vh; }
+    .wrap { max-width:560px; margin:0 auto; padding:20px 16px 40px; }
+    .tag { text-align:center; font-weight:800; color:var(--teal-ink); font-size:16px; }
+    h1 { text-align:center; font:900 52px/1 "Nunito",sans-serif; color:var(--yellow); -webkit-text-stroke:7px var(--ink); paint-order:stroke fill; margin:4px 0 14px; }
+    .card { background:#fff; border:4px solid var(--ink); border-radius:22px; box-shadow:0 5px 0 rgba(0,0,0,.18); padding:16px; margin-bottom:16px; }
+    .count { text-align:center; font:900 clamp(26px, 8vw, 40px)/1.1 "Nunito",sans-serif; white-space:nowrap; }
+    .count em { font-style:normal; color:var(--red); }
+    .sub { text-align:center; font-weight:700; color:#8a4a12; font-size:14px; margin-top:2px; }
+    .bar { height:22px; border:4px solid var(--ink); border-radius:14px; background:#fff; overflow:hidden; margin-top:12px; }
+    .bar i { display:block; height:100%; background:var(--yellow); border-right:3px solid var(--ink); min-width:14px; }
+    .meta { display:flex; justify-content:space-between; font-size:13px; font-weight:700; color:#555; margin-top:8px; }
+    .crown { background:var(--yellow); }
+    .first { background:linear-gradient(135deg,#ffe36b,#ffc21f); border-width:4px; }
+    .first h2 { font:900 24px "Nunito",sans-serif; margin-bottom:10px; }
+    .first .note { font-size:13px; font-weight:700; margin-top:8px; color:#5a3c00; }
+    .first .one { display:flex; align-items:center; gap:12px; background:#fff; border:3px solid #111; border-radius:16px; padding:12px 14px; }
+    .first .one b { font:900 26px "Nunito",sans-serif; }
+    .first .one i { font-style:normal; font:900 30px "Nunito",sans-serif; color:#e8412b; }
+    .crown h2, .list h2, .join h2 { font:900 24px "Nunito",sans-serif; margin-bottom:10px; display:flex; align-items:center; gap:8px; }
+    .king { display:flex; align-items:center; gap:12px; background:#fff; border:3px solid var(--ink); border-radius:16px; padding:10px 14px; }
+    .king svg { width:46px; flex:none; }
+    .king b { font:900 24px "Nunito",sans-serif; }
+    .king span { margin-left:auto; font-weight:800; color:var(--red); font-size:20px; }
+    .past { margin-top:10px; font-size:13px; font-weight:700; }
+    .past div { display:flex; justify-content:space-between; padding:4px 2px; border-bottom:2px dashed rgba(0,0,0,.15); }
+    input { width:100%; font:600 16px "Poppins",sans-serif; padding:10px 14px; border:3px solid var(--ink); border-radius:14px; margin-bottom:10px; }
+    .chips { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
+    .chip { font:700 13px "Poppins",sans-serif; padding:5px 12px; border:2px solid var(--ink); border-radius:20px; background:#fff; cursor:pointer; }
+    .chip.on { background:var(--ink); color:#fff; }
+    .row { display:flex; align-items:center; gap:10px; background:var(--cream); border:2px solid var(--ink); border-radius:12px; padding:8px 12px; margin-bottom:6px; font-weight:700; }
+    .row .n { color:#888; font-size:12px; width:44px; }
+    .row .d { margin-left:auto; font-size:12px; color:#8a4a12; }
+    .row .a { color:var(--red); font-weight:800; min-width:44px; text-align:right; }
+    .empty { text-align:center; padding:24px 8px; font-weight:700; color:#666; }
+    .empty b { display:block; font:900 26px "Nunito",sans-serif; color:var(--ink); margin-bottom:6px; }
+    .more[hidden] { display:none; }
+    .more { display:block; width:100%; margin-top:6px; font:800 15px "Poppins",sans-serif; padding:10px; border:3px solid var(--ink); border-radius:14px; background:var(--yellow); cursor:pointer; }
+    .join { text-align:center; }
+    .join img { width:220px; max-width:70%; border:4px solid var(--ink); border-radius:18px; padding:8px; background:#fff; margin:6px auto 10px; display:block; }
+    .join p { font-size:14px; font-weight:600; margin-top:6px; }
+    .pill { display:inline-block; background:var(--yellow); border:3px solid var(--ink); border-radius:20px; font-weight:800; padding:4px 16px; }
+    .fine { font-size:12.5px; line-height:1.5; color:#333; }
+    .fine li { margin:4px 0 4px 18px; }
+    footer { text-align:center; font-size:12px; color:var(--teal-ink); font-weight:700; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="tag">#1RupayaChallenge</div>
+    <h1 id="day">DAY 1</h1>
+
+    <div class="card">
+      <div class="count"><em id="people">0</em> / 1,00,000 log</div>
+      <div class="sub">₹1 · ek lakh log · ek sapna</div>
+      <div class="bar"><i id="fill" style="width:0%"></i></div>
+      <div class="meta"><span id="pct">0%</span><span id="updated">Updated: —</span></div>
+    </div>
+
+    <div class="card first">
+      <h2>🥇 Supporter #1 · Forever</h2>
+      <div id="first"></div>
+      <div class="note">Sabse pehle ₹1 bhejne wala. Hamesha yahin sabse upar, aur har video mein naam.</div>
+    </div>
+
+    <div class="card crown">
+      <h2>👑 Supporter of the Day</h2>
+      <div id="king"></div>
+      <div class="past" id="past"></div>
+    </div>
+
+    <div class="card list">
+      <h2>🙏 Har supporter</h2>
+      <input id="q" type="search" placeholder="Apna naam dhoondo..." autocomplete="off" />
+      <div class="chips" id="days"></div>
+      <div id="rows"></div>
+      <button class="more" id="more" hidden>Aur dikhao</button>
+    </div>
+
+    <div class="card join">
+      <h2 style="justify-content:center">Aap bhi judo</h2>
+      <img src="upi-qr.jpg" alt="UPI QR code" />
+      <span class="pill">QR SCAN KARO · SIRF ₹1</span>
+      <p>Paise nahi bhej sakte? Follow aur share kar do. Wo bhi bahut hai.</p>
+    </div>
+
+    <div class="card">
+      <h2 style="font:900 20px 'Nunito',sans-serif;margin-bottom:6px">Saaf baat</h2>
+      <ul class="fine">
+        <li>Naam payment app jaisa hi likha hai, sirf first name + surname ka pehla letter (jaise "Priya R.").</li>
+        <li>Naam hatwana ya badalwana hai? <span id="contact">DM karo</span>, 24 ghante mein hata diya jayega.</li>
+        <li>List roz video ke saath update hoti hai. Counter = kitne alag log jude, rupaye nahi.</li>
+        <li>Ye ek fun challenge hai. Koi bhi payment refund ya reward ka vaada nahi hai.</li>
+      </ul>
+    </div>
+    <footer>#1RupayaChallenge · har din naya video</footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    const D = window.CHALLENGE || { goal: 100000, day: 1, updated: "", contact: "", supporters: [] };
+    const fmt = (n) => n.toLocaleString("en-IN");
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const people = D.supporters.length;
+    document.getElementById("day").textContent = "DAY " + D.day;
+    document.getElementById("people").textContent = fmt(people);
+    const pct = Math.min(100, (people / D.goal) * 100);
+    document.getElementById("fill").style.width = pct + "%";
+    document.getElementById("pct").textContent = (pct < 1 && people ? pct.toFixed(2) : Math.round(pct)) + "%";
+    document.getElementById("updated").textContent = "Updated: " + (D.updated || "—");
+    if (D.contact) document.getElementById("contact").textContent = D.contact + " pe DM karo";
+
+    // Supporter #1 forever (locked by tools/update_supporters.py)
+    document.getElementById("first").innerHTML = D.first
+      ? `<div class="one"><i>#1</i><div><b>${esc(D.first.name)}</b><div style="font-size:12px;font-weight:700">Day ${D.first.day} se, hamesha ke liye</div></div></div>`
+      : '<div class="one"><i>#1</i><div><b>Aap ho sakte ho!</b><div style="font-size:12px;font-weight:700">Abhi khaali hai. Pehla ₹1 bhejo, ye jagah aapki.</div></div></div>';
+
+    // crown: biggest supporter of each day (computed by tools/update_supporters.py)
+    const days = [...new Set(D.supporters.map((s) => s.day))].sort((a, b) => b - a);
+    const crowns = D.crowns || [];
+    const crownSvg = '<svg viewBox="0 0 400 300" stroke="#111" stroke-width="18" stroke-linejoin="round"><path d="M40 250 L20 70 L120 150 L200 30 L280 150 L380 70 L360 250 Z" fill="#ffd21f"/><circle cx="200" cy="190" r="26" fill="#e8412b"/></svg>';
+    const king = document.getElementById("king");
+    if (crowns.length) {
+      const k = crowns[0];
+      king.innerHTML = `<div class="king">${crownSvg}<div><b>${esc(k.name)}</b><div style="font-size:12px;font-weight:700">Day ${k.day}</div></div><span>₹${fmt(k.amount)}</span></div>`;
+      document.getElementById("past").innerHTML = crowns.slice(1, 8).map((c) =>
+        `<div><span>Day ${c.day} · ${esc(c.name)}</span><span>₹${fmt(c.amount)}</span></div>`).join("");
+    } else {
+      king.innerHTML = '<div class="king">' + crownSvg + '<div><b>Aap ho sakte ho!</b><div style="font-size:12px;font-weight:700">Aaj ka pehla crown abhi khaali hai</div></div></div>';
+    }
+
+    // list with search, day filter and paging
+    let filterDay = null, shown = 100;
+    const chips = document.getElementById("days");
+    const renderChips = () => {
+      chips.innerHTML = [null, ...days].map((d) => `<button class="chip${d === filterDay ? " on" : ""}" data-d="${d ?? ""}">${d === null ? "Sab" : "Day " + d}</button>`).join("");
+    };
+    chips.addEventListener("click", (e) => {
+      const b = e.target.closest(".chip"); if (!b) return;
+      filterDay = b.dataset.d ? Number(b.dataset.d) : null; shown = 100; renderChips(); renderRows();
+    });
+    const rows = document.getElementById("rows"), more = document.getElementById("more"), q = document.getElementById("q");
+    const renderRows = () => {
+      const term = q.value.trim().toLowerCase();
+      const list = D.supporters.map((s, i) => ({ ...s, no: i + 1 }))
+        .filter((s) => (filterDay === null || s.day === filterDay) && (!term || s.name.toLowerCase().includes(term)))
+        .reverse();
+      if (!D.supporters.length) {
+        rows.innerHTML = '<div class="empty"><b>Pehle supporter bano!</b>Abhi list khaali hai. QR scan karo aur aapka naam #1 pe hoga.</div>';
+        more.hidden = true; return;
+      }
+      if (!list.length) { rows.innerHTML = '<div class="empty">Ye naam nahi mila. Thoda alag spelling try karo, ya kal dobara dekho.</div>'; more.hidden = true; return; }
+      rows.innerHTML = list.slice(0, shown).map((s) =>
+        `<div class="row"><span class="n">#${fmt(s.no)}</span><span>${esc(s.name)}</span><span class="d">Day ${s.day}</span><span class="a">₹${fmt(s.amount)}</span></div>`).join("");
+      more.hidden = list.length <= shown;
+    };
+    more.addEventListener("click", () => { shown += 200; renderRows(); });
+    q.addEventListener("input", () => { shown = 100; renderRows(); });
+    renderChips(); renderRows();
+  </script>
+</body>
+</html>
